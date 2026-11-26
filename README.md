@@ -10,6 +10,8 @@ In particular, $a(1)=1$, $a(2)=4$, $a(3)=9$, and $a(n)=2a(n-1)+a(n-3)$ for every
 
 R. H. Hardin introduced the sequence in 2011. Its OEIS entry lists the recurrence as empirical, credits Colin Barker (2012) for the empirical generating function, and records an empirical identity of R. J. Mathar (2026). The contribution here is a proof of these formulas for all lengths. [OEIS A183304](https://oeis.org/A183304)
 
+The [wider-strip results](wider/README.md) give exact recurrences and their minimal orders for widths 4 through 8.
+
 ## Counting by the last two rows
 
 Each row is a three-bit word. For rows p, r, s, let V(p,r,s) mean that every bit of r passes the neighbour rule, counting the bit immediately above and below it and the horizontally adjacent bits in r. A missing row at the top or bottom contributes no neighbour.
